@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-WordLens is a cross-platform desktop translation tool (selected-text translation + screen-region OCR translation) built with Avalonia UI on .NET 11 plus a Rust native helper. It runs as a tray app with global hotkeys, streams results from multiple translation providers in parallel, and ships as NativeAOT binaries. License: GPL-3.0-only. See `AGENTS.md` and `README.md` (Chinese) for additional detail; code comments and log messages are frequently in Chinese — match the surrounding style.
+WordLens is a cross-platform desktop translation tool (selected-text translation + screen-region OCR translation) built with Avalonia UI on .NET 11 plus a Rust native helper. It runs as a tray app with global hotkeys, streams results from multiple translation providers in parallel, and ships as NativeAOT binaries. License: MITNC-1.0. See `AGENTS.md` and `README.md` (Chinese) for additional detail; code comments and log messages are frequently in Chinese — match the surrounding style.
 
 ## Commands
 

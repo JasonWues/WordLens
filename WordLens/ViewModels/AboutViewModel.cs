@@ -40,11 +40,11 @@ public partial class AboutViewModel : ViewModelBase
 
     public string Copyright => $"© {DateTime.Now.Year} WordLens";
 
-    public string License => "GNU GPL v3.0";
+    public string License => "MITNC-1.0";
 
-    public string LicenseText => @"WordLens is licensed under the GNU General Public License v3.0 only (GPL-3.0-only).
+    public string LicenseText => @"WordLens is licensed under the MIT + NO CLAUDE License (MITNC-1.0).
 
-You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 3 of the License.
+MIT-style permissive terms for everyone except Anthropic, PBC.
 
 See the LICENSE file in this repository for the full license text.";
 

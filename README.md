@@ -213,4 +213,4 @@ Use `dotnet build`, `dotnet test WordLens.Test/WordLens.Test.csproj`, and `dotne
 
 ## License
 
-WordLens is licensed under the GNU General Public License v3.0 only (`GPL-3.0-only`). See `LICENSE` for the full license text.
+WordLens is licensed under the MIT + NO CLAUDE License (`MITNC-1.0`). See `LICENSE` for the full license text.
